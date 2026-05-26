@@ -1,0 +1,8 @@
+TCG SOP Wizard Clean 17 QA
+- ZIP is flat: upload all files directly to GitHub root.
+- Dashboard buttons are slightly larger than Clean 16.
+- Dashboard buttons have been moved upward to occupy the empty space below the WIZARD/title area.
+- Dashboard still includes: Create A New SOP, Required SOPs, Urgent Process Change.
+- Portrait and landscape scaling retained.
+- Required SOPs and Urgent Process Change pages retained.
+- Create SOP Main Assembly dropdown retained: SBX, CNV, CHS, OTHER.
